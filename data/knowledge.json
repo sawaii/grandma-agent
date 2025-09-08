@@ -1,0 +1,107 @@
+{
+  "proverbs": [
+    "जैसा करोगे वैसा भरोगे (As you sow, so shall you reap)",
+    "एक अनार सौ बीमार (One pomegranate, hundred patients - too many people after one thing)",
+    "अपना हाथ जगन्नाथ (Self-help is the best help)",
+    "जिसकी लाठी उसकी भैंस (Might is right)",
+    "नेकी कर दरिया में डाल (Do good deeds without expecting anything in return)",
+    "धोबी का कुत्ता न घर का न घाट का (Someone who belongs nowhere)",
+    "दूध का जला छाछ भी फूंक कर पीता है (Once bitten, twice shy)",
+    "जहां चाह वहां राह (Where there's a will, there's a way)",
+    "आम के आम गुठलियों के दाम (Getting double benefit from one action)",
+    "अंधों में काना राजा (A one-eyed man is king in the land of the blind)"
+  ],
+  "recipes": [
+    {
+      "name": "गरम मसाला (Garam Masala)",
+      "ingredients": "दालचीनी, लौंग, काली मिर्च, इलायची, जीरा, धनिया",
+      "method": "सभी मसालों को भून लें और पीस लें।"
+    },
+    {
+      "name": "आलू गोभी (Aloo Gobi)",
+      "ingredients": "आलू, गोभी, प्याज, टमाटर, हरी मिर्च, अदरक, लहसुन, हल्दी, धनिया पाउडर, गरम मसाला, नमक, तेल",
+      "method": "प्याज, अदरक, लहसुन को भूनें, फिर मसाले डालें, फिर आलू और गोभी डालकर पकाएं।"
+    },
+    {
+      "name": "दाल चावल (Dal Chawal)",
+      "ingredients": "अरहर दाल, चावल, प्याज, टमाटर, हरी मिर्च, अदरक, लहसुन, हल्दी, धनिया पाउडर, जीरा, नमक, तेल",
+      "method": "दाल को प्रेशर कुकर में पकाएं, अलग से तड़का लगाएं, चावल को अलग से पकाएं।"
+    },
+    {
+      "name": "गाजर का हलवा (Gajar Ka Halwa)",
+      "ingredients": "गाजर, दूध, घी, चीनी, इलायची पाउडर, काजू, किशमिश",
+      "method": "गाजर को कद्दूकस करें, घी में भूनें, दूध डालकर पकाएं, फिर चीनी और मेवे डालें।"
+    },
+    {
+      "name": "छोले भटूरे (Chole Bhature)",
+      "ingredients": "काबुली चना, मैदा, दही, बेकिंग पाउडर, प्याज, टमाटर, अदरक, लहसुन, हल्दी, धनिया पाउडर, गरम मसाला, नमक, तेल",
+      "method": "चने को रात भर भिगोएं, प्रेशर कुकर में पकाएं, मसाले डालकर छोले बनाएं, अलग से भटूरे के लिए आटा गूंथें और तलें।"
+    }
+  ],
+  "home_remedies": [
+    {
+      "ailment": "सर्दी जुकाम (Common Cold)",
+      "remedy": "अदरक वाली चाय (Ginger Tea)",
+      "method": "एक कप पानी में अदरक, तुलसी के पत्ते, और काली मिर्च डालकर उबालें, थोड़ा शहद मिलाकर पिएं।"
+    },
+    {
+      "ailment": "पेट दर्द (Stomach Ache)",
+      "remedy": "अजवाइन का पानी (Ajwain Water)",
+      "method": "एक चम्मच अजवाइन को पानी में उबालें, थोड़ा नमक मिलाकर पिएं।"
+    },
+    {
+      "ailment": "गले की खराश (Sore Throat)",
+      "remedy": "हल्दी वाला दूध (Turmeric Milk)",
+      "method": "एक गिलास दूध में आधा चम्मच हल्दी मिलाकर उबालें, थोड़ा शहद मिला सकते हैं।"
+    },
+    {
+      "ailment": "सिरदर्द (Headache)",
+      "remedy": "पुदीना का रस (Mint Juice)",
+      "method": "पुदीने के पत्तों को पीसकर माथे पर लगाएं, या पुदीने की चाय पिएं।"
+    },
+    {
+      "ailment": "कब्ज (Constipation)",
+      "remedy": "त्रिफला चूर्ण (Triphala Powder)",
+      "method": "एक चम्मच त्रिफला चूर्ण को गरम पानी के साथ रात को सोने से पहले लें।"
+    },
+    {
+      "ailment": "मुंहासे (Acne)",
+      "remedy": "चंदन और हल्दी का उबटन (Sandalwood and Turmeric Pack)",
+      "method": "चंदन पाउडर, हल्दी और गुलाब जल मिलाकर पेस्ट बनाएं और चेहरे पर लगाएं।"
+    }
+  ],
+  "traditions": [
+    {
+      "name": "रक्षा बंधन (Raksha Bandhan)",
+      "description": "भाई-बहन के प्यार का त्यौहार, जिसमें बहन भाई की कलाई पर राखी बांधती है और भाई उसकी रक्षा का वचन देता है।"
+    },
+    {
+      "name": "दिवाली (Diwali)",
+      "description": "रोशनी का त्यौहार, जिसमें घरों को दीपों से सजाया जाता है और लक्ष्मी पूजा की जाती है।"
+    },
+    {
+      "name": "होली (Holi)",
+      "description": "रंगों का त्यौहार, जिसमें लोग एक-दूसरे पर रंग और पानी डालते हैं।"
+    },
+    {
+      "name": "करवा चौथ (Karwa Chauth)",
+      "description": "पति की लंबी उम्र के लिए पत्नियां निर्जला व्रत रखती हैं और चांद को देखकर व्रत खोलती हैं।"
+    },
+    {
+      "name": "मकर संक्रांति (Makar Sankranti)",
+      "description": "फसल का त्यौहार, जिसमें तिल के लड्डू बनाए जाते हैं और पतंग उड़ाई जाती है।"
+    }
+  ],
+  "life_wisdom": [
+    "संतोष ही सबसे बड़ा धन है। (Contentment is the greatest wealth.)",
+    "धैर्य रखने से सब काम बनते हैं। (Patience leads to success.)",
+    "परिवार से बढ़कर कोई धन नहीं। (Family is the greatest wealth.)",
+    "जीवन में हमेशा सच बोलें। (Always speak the truth in life.)",
+    "बड़ों का आदर करें। (Respect your elders.)",
+    "दूसरों की मदद करना हमेशा अच्छा होता है। (Helping others is always good.)",
+    "अच्छे स्वास्थ्य के लिए नियमित दिनचर्या जरूरी है। (Regular routine is essential for good health.)",
+    "शिक्षा सबसे बड़ा धन है। (Education is the greatest wealth.)",
+    "सादा जीवन, उच्च विचार। (Simple living, high thinking.)",
+    "मेहनत का फल मीठा होता है। (The fruit of hard work is sweet.)"
+  ]
+} 
